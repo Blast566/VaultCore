@@ -1,1 +1,1 @@
-CREATE DATABASE fraud_audit_db;
+CREATE DATABASE fraud_audit_db
