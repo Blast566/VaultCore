@@ -1,0 +1,1 @@
+CREATE DATABASE fraud_audit_db;
